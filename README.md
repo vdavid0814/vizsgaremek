@@ -1,6 +1,6 @@
 # PC konfigurátor
 
-**Csapat:** ?
+**Csapat:** 2
 
 **Mire jó:** Segít játékra alkalmas számítógépet összeállítani technikai tudás nélkül: a játékok, a felbontás, a kívánt FPS és a keretösszeg alapján ajánl kiegyensúlyozott konfigurációt aktuális árakkal, várható FPS-sel és webshop-linkekkel.
 
