@@ -4,6 +4,6 @@ GitHub: MarciPisch
 
 My part: A backendel történő számítások: ideális konfig, fps számok, bottleneck, ár kiszámítása stb…
 
-My tables: the tables from our concept that I own.
+My tables: konfig_alkatresz, konfig_jatek
 
-My screens: the screens I build.
+My screens: backend, weboldalon az az ablak ahol a konfiguráció eredményei jelennek meg 
