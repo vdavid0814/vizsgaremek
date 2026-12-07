@@ -15,3 +15,9 @@
 ## English
 
 PC Configurator is a web app that helps people build a gaming PC without deep technical knowledge: it recommends a balanced configuration based on the games, resolution, target FPS and budget, with current prices, expected FPS and links to Hungarian webshops.
+
+## Live pages
+
+- Varga Dávid: https://vdavid0814.github.io/vizsgaremek/pages/varga-david.html
+- Pisch Márton: https://vdavid0814.github.io/vizsgaremek/pages/pisch-marci.html
+- Kuri Gergő: https://vdavid0814.github.io/vizsgaremek/pages/kuri-gergo.html

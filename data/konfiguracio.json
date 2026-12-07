@@ -1,0 +1,5 @@
+[
+  { "id": 1, "nev": "Belépő gamer gép", "cel": "Full HD játék", "keret": 350000, "cpu_id": 2, "gpu_id": 3 },
+  { "id": 2, "nev": "Erős gamer gép", "cel": "1440p játék", "keret": 450000, "cpu_id": 1, "gpu_id": 4 },
+  { "id": 3, "nev": "Videóvágó gép", "cel": "Videószerkesztés", "keret": 400000, "cpu_id": 1, "gpu_id": 3 }
+]
