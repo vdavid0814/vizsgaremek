@@ -34,13 +34,13 @@
 
         // CHANGE 4: one block per column, with your keys (nev, ar, perc...)
         
-        const cell2 = document.createElement("td");
-        cell2.textContent = list[i].id;
-        row.appendChild(cell2);
-        
         const cell1 = document.createElement("td");
-        cell1.textContent = list[i].nev;
+        cell1.textContent = list[i].id;
         row.appendChild(cell1);
+        
+        const cell2 = document.createElement("td");
+        cell2.textContent = list[i].nev;
+        row.appendChild(cell2);
     
         const cell3 = document.createElement("td");
         cell3.textContent = list[i].min_cpu_pont;
