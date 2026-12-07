@@ -1,0 +1,7 @@
+[
+  { "id": 1, "nev": "CyberPunk 2077","min_cpu_pont": 50, "min_gpu_pont": 54, "igeny_szorzo": 1 },
+  { "id": 2, "nev": "The Witcher 4","min_cpu_pont": 75, "min_gpu_pont": 76, "igeny_szorzo": 4 },
+  { "id": 3, "nev": "Farm Simulator 2022","min_cpu_pont": 65, "min_gpu_pont": 45, "igeny_szorzo": 2 },
+  { "id": 4, "nev": "Stumble Guys","min_cpu_pont": 60, "min_gpu_pont":65, "igeny_szorzo": 3 }
+]
+

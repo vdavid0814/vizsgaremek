@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>játékok</title> <!-- CHANGE 1: the name of your screen -->
+</head>
+<body>
+  <h1>játékok</h1> <!-- CHANGE 1: here too -->
+
+  <table>
+    <thead>
+      <tr> <!-- CHANGE 3: one th per column you show -->
+        <th>id</th>
+        <th>nev</th>
+        <th>min_cpu_pont</th>
+        <th>min_gpu_pont</th>
+        <th>igeny_szorzo</th>
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <script>
+    const address = "jatek.json"; // CHANGE 2: your file
+
+    async function load() {
+      const response = await fetch(address);
+      const list = await response.json();
+      const tbody = document.getElementById("rows");
+
+      for (let i = 0; i < list.length; i++) {
+        const row = document.createElement("tr");
+
+        // CHANGE 4: one block per column, with your keys (nev, ar, perc...)
+        
+        const cell2 = document.createElement("td");
+        cell2.textContent = list[i].id;
+        row.appendChild(cell2);
+        
+        const cell1 = document.createElement("td");
+        cell1.textContent = list[i].nev;
+        row.appendChild(cell1);
+    
+        const cell3 = document.createElement("td");
+        cell3.textContent = list[i].min_cpu_pont;
+        row.appendChild(cell3);
+
+        const cell4 = document.createElement("td");
+        cell4.textContent = list[i].min_gpu_pont;
+        row.appendChild(cell4);
+
+        const cell5 = document.createElement("td");
+        cell5.textContent = list[i].igeny_szorzo;
+        row.appendChild(cell5);
+
+        tbody.appendChild(row);
+      }
+    }
+
+    load();
+  </script>
+</body>
+</html>
