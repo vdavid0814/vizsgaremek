@@ -1,0 +1,7 @@
+[
+  { "id": 1, "kategoria": "CPU", "nev": "AMD Ryzen 5 7600", "gyarto": "AMD", "teljesitmeny_pont": 72, "ar": 69990, "webshop_url": "https://www.arukereso.hu/CategorySearch.php?st=Ryzen+5+7600" },
+  { "id": 2, "kategoria": "CPU", "nev": "Intel Core i5-14400F", "gyarto": "Intel", "teljesitmeny_pont": 70, "ar": 64990, "webshop_url": "https://www.arukereso.hu/CategorySearch.php?st=i5-14400F" },
+  { "id": 3, "kategoria": "GPU", "nev": "GeForce RTX 4060 8GB", "gyarto": "NVIDIA", "teljesitmeny_pont": 65, "ar": 119990, "webshop_url": "https://www.arukereso.hu/CategorySearch.php?st=RTX+4060" },
+  { "id": 4, "kategoria": "GPU", "nev": "Radeon RX 7700 XT 12GB", "gyarto": "AMD", "teljesitmeny_pont": 80, "ar": 159990, "webshop_url": "https://www.arukereso.hu/CategorySearch.php?st=RX+7700+XT" },
+  { "id": 5, "kategoria": "RAM", "nev": "Kingston Fury Beast 32GB DDR5-6000", "gyarto": "Kingston", "teljesitmeny_pont": 55, "ar": 39990, "webshop_url": "https://www.arukereso.hu/CategorySearch.php?st=Fury+Beast+32GB+DDR5" }
+]
